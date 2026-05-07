@@ -1,27 +1,27 @@
 # MarkShelf Readme Workspace
 
-这个目录是一个可以直接用 MarkShelf 打开的产品演示工作区。它的目标不是替代官网文案，而是把产品的真实使用特性整理成一组适合截图、录屏和后续发布网站素材整理的 Markdown 页面。
+This directory is a product demo workspace that can be opened directly in MarkShelf. Its goal is not to replace the official website copy, but to organize the product's real usage features into a set of Markdown pages suitable for screenshots, screen recordings, and future website asset preparation.
 
-## 推荐截图路线
+## Recommended Screenshot Flow
 
-1. 打开 MarkShelf，选择 `Add Folder...`，载入这个 `mark_shelf_readme` 目录。
-2. 先打开 [Product Tour - Screenshot Ready](01_product_tour/Product%20Tour%20-%20Screenshot%20Ready.md)，作为第一张主视觉截图。
-3. 用 `Cmd Shift O` 搜索 `workspace`，打开 [Workspace Operations](02_workspace_operations/Workspace%20Operations.md)，截图左侧目录树、右侧大纲和中间预览区。
-4. 打开 [Mermaid and Markdown Rendering](03_reading_experience/Mermaid%20and%20Markdown%20Rendering.md)，截图本地 Mermaid 图和 Markdown 渲染能力。
-5. 打开 [Reading State and Raw Mode](03_reading_experience/Reading%20State%20and%20Raw%20Mode.md)，右键预览区选择 `View Raw Markdown`，截图 `[Raw]` 标签页。
-6. 打开 [Privacy Position](04_privacy_and_distribution/Privacy%20Position.md)，作为隐私、本地优先和 App Store 素材页。
+1. Open MarkShelf, choose `Add Folder...`, and load this `mark_shelf_readme` directory.
+2. Open [Product Tour - Screenshot Ready](01_product_tour/Product%20Tour%20-%20Screenshot%20Ready.md) first as the primary hero screenshot.
+3. Use `Cmd Shift O` to search for `workspace`, open [Workspace Operations](02_workspace_operations/Workspace%20Operations.md), and capture the left directory tree, right outline, and center preview area.
+4. Open [Mermaid and Markdown Rendering](03_reading_experience/Mermaid%20and%20Markdown%20Rendering.md) to capture local Mermaid diagrams and Markdown rendering capabilities.
+5. Open [Reading State and Raw Mode](03_reading_experience/Reading%20State%20and%20Raw%20Mode.md), right-click the preview area, choose `View Raw Markdown`, and capture the `[Raw]` tab.
+6. Open [Privacy Position](04_privacy_and_distribution/Privacy%20Position.md) as the privacy, local-first, and App Store asset page.
 
-## 这个目录覆盖的产品特性
+## Product Features Covered by This Directory
 
-| 模块 | 已整理内容 |
+| Module | Covered Content |
 | --- | --- |
-| 工作区 | 多本地文件夹、侧边栏目录树、精确拖放复制、新建目录、删除到废纸篓、Finder 和 Cursor 集成 |
-| 导航 | Quick Open、Recents、菜单栏最近文件、标签页、前进后退、内部链接、Wiki 链接 |
-| 阅读 | Markdown 预览、右侧大纲、文内搜索、Raw Markdown 标签、阅读位置恢复、已读状态 |
-| 呈现 | 10 套主题、字号缩放、专注阅读、Mermaid 本地渲染、PDF 导出 |
-| 隐私 | macOS 沙盒、用户显式授权文件夹、无账号、无遥测、Mermaid 不走 CDN |
+| Workspace | Multiple local folders, sidebar directory tree, precise drag-and-drop copying, new folders, move-to-trash deletion, Finder integration, and Cursor integration |
+| Navigation | Quick Open, Recents, menu bar recent files, tabs, back and forward navigation, internal links, and Wiki links |
+| Reading | Markdown preview, right-side outline, in-document search, Raw Markdown tab, reading position restoration, and read status |
+| Presentation | 10 themes, font size scaling, focused reading, local Mermaid rendering, and PDF export |
+| Privacy | macOS sandboxing, explicitly authorized user folders, no account, no telemetry, and no CDN for Mermaid |
 
-## 文档索引
+## Document Index
 
 - [Product Tour - Screenshot Ready](01_product_tour/Product%20Tour%20-%20Screenshot%20Ready.md)
 - [Product Philosophy](01_product_tour/Product%20Philosophy.md)
@@ -37,8 +37,8 @@
 - [Privacy Position](04_privacy_and_distribution/Privacy%20Position.md)
 - [App Store Screenshot Checklist](04_privacy_and_distribution/App%20Store%20Screenshot%20Checklist.md)
 
-## 演示素材
+## Demo Assets
 
 ![MarkShelf app icon](assets/app-icon.png)
 
-`05_demo_library` 下面是一组模拟真实知识库的 Markdown 文件。它们用于演示目录树、Quick Open、内部链接、Wiki 链接、表格、代码块、引用、列表和 Mermaid 图。
+`05_demo_library` contains a set of Markdown files that simulate a real knowledge base. They are used to demonstrate the directory tree, Quick Open, internal links, Wiki links, tables, code blocks, blockquotes, lists, and Mermaid diagrams.
