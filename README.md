@@ -9,15 +9,16 @@ This directory is a product demo workspace that can be opened directly in MarkSh
 3. Use `Cmd Shift O` to search for `workspace`, open [Workspace Operations](02_workspace_operations/Workspace%20Operations.md), and capture the left directory tree, right outline, and center preview area.
 4. Open [Mermaid and Markdown Rendering](03_reading_experience/Mermaid%20and%20Markdown%20Rendering.md) to capture local Mermaid diagrams and Markdown rendering capabilities.
 5. Open [Reading State and Raw Mode](03_reading_experience/Reading%20State%20and%20Raw%20Mode.md), right-click the preview area, choose `View Raw Markdown`, and capture the `[Raw]` tab.
-6. Open [Privacy Position](04_privacy_and_distribution/Privacy%20Position.md) as the privacy, local-first, and App Store asset page.
+6. Open [HTML Artifact Gallery](05_demo_library/html_artifacts/index.html) to show local HTML/HTM as an AI artifact reading format.
+7. Open [Privacy Position](04_privacy_and_distribution/Privacy%20Position.md) as the privacy, local-first, and App Store asset page.
 
 ## Product Features Covered by This Directory
 
 | Module | Covered Content |
 | --- | --- |
 | Workspace | Multiple local folders, sidebar directory tree, precise drag-and-drop copying, new folders, move-to-trash deletion, Finder integration, and Cursor integration |
-| Navigation | Quick Open, Recents, menu bar recent files, tabs, back and forward navigation, internal links, and Wiki links |
-| Reading | Markdown preview, right-side outline, in-document search, Raw Markdown tab, reading position restoration, and read status |
+| Navigation | Quick Open, Recents, menu bar recent files, tabs, back and forward navigation, internal links, Wiki links, and local HTML links |
+| Reading | Markdown preview, local HTML/HTM preview, right-side outline, in-document search, Raw Markdown tab, reading position restoration, and read status |
 | Presentation | 10 themes, font size scaling, focused reading, local Mermaid rendering, and PDF export |
 | Privacy | macOS sandboxing, explicitly authorized user folders, no account, no telemetry, and no CDN for Mermaid |
 
@@ -36,9 +37,13 @@ This directory is a product demo workspace that can be opened directly in MarkSh
 - [Theme and Focus Mode](03_reading_experience/Theme%20and%20Focus%20Mode.md)
 - [Privacy Position](04_privacy_and_distribution/Privacy%20Position.md)
 - [App Store Screenshot Checklist](04_privacy_and_distribution/App%20Store%20Screenshot%20Checklist.md)
+- [HTML Artifact Gallery](05_demo_library/html_artifacts/index.html)
+- [AI Research Brief](05_demo_library/html_artifacts/ai_research_brief.html)
+- [Interactive Ops Dashboard](05_demo_library/html_artifacts/interactive_ops_dashboard.htm)
+- [Visual Knowledge Map](05_demo_library/html_artifacts/visual_knowledge_map.html)
 
 ## Demo Assets
 
 ![MarkShelf app icon](assets/app-icon.png)
 
-`05_demo_library` contains a set of Markdown files that simulate a real knowledge base. They are used to demonstrate the directory tree, Quick Open, internal links, Wiki links, tables, code blocks, blockquotes, lists, and Mermaid diagrams.
+`05_demo_library` contains Markdown and HTML files that simulate a real knowledge base. They are used to demonstrate the directory tree, Quick Open, internal links, Wiki links, tables, code blocks, blockquotes, lists, Mermaid diagrams, local HTML/HTM rendering, relative CSS/JS resources, and HTML reading state.

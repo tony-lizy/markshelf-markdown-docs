@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MarkShelf HTML Artifact Gallery</title>
+  <link rel="stylesheet" href="assets/html_examples.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark"></span>MarkShelf HTML Gallery</div>
+      <nav class="nav">
+        <a href="#gallery">Gallery</a>
+        <a href="#checks">Reader checks</a>
+        <a href="../../03_reading_experience/Reading Surface.md">Markdown link</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Local AI artifacts</span>
+        <h1>HTML can be a reading format.</h1>
+        <p class="lede">
+          These files are intentionally local-first: no CDN, no remote images, no browser chrome.
+          They exercise WebKit rendering, relative assets, in-page anchors, local HTML links,
+          Markdown links, read state, find, zoom, and PDF export.
+        </p>
+        <div class="tag-row">
+          <span class="tag">.html</span>
+          <span class="tag">.htm</span>
+          <span class="tag">relative CSS</span>
+          <span class="tag">relative JS</span>
+          <span class="tag">local links</span>
+        </div>
+      </div>
+      <div class="panel stage" aria-label="Document orbit">
+        <div class="orbit"></div>
+        <div class="orbit"></div>
+        <div class="orbit"></div>
+        <div class="node core">Reader</div>
+        <a class="node n1" href="ai_research_brief.html">Brief</a>
+        <a class="node n2" href="interactive_ops_dashboard.htm">Ops</a>
+        <a class="node n3" href="visual_knowledge_map.html">Map</a>
+        <a class="node n4" href="../../README.md">Docs</a>
+      </div>
+    </section>
+
+    <section id="gallery" class="section panel">
+      <h2>Examples</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>AI Research Brief</h3>
+          <p>A polished long-form report with anchors, metrics, charts, and local links.</p>
+          <a href="ai_research_brief.html">Open research brief</a>
+        </article>
+        <article class="card">
+          <h3>Interactive Ops Dashboard</h3>
+          <p>An `.htm` dashboard with local JavaScript filters and randomized chart values.</p>
+          <a href="interactive_ops_dashboard.htm">Open dashboard</a>
+        </article>
+        <article class="card">
+          <h3>Visual Knowledge Map</h3>
+          <p>A dense visual map that links to Markdown docs and an image asset.</p>
+          <a href="visual_knowledge_map.html">Open knowledge map</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="checks" class="section panel">
+      <h2>Reader checks</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="time">Find</div>
+          <div>Search for "artifact", "WebKit", or "local" with Cmd+F.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="time">Scroll</div>
+          <div>Scroll deep into any example, switch tabs, and return to verify position restore.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="time">Links</div>
+          <div>Open a local HTML link, a Markdown link, and the local app icon image link.</div>
+        </div>
+        <div class="timeline-item">
+          <div class="time">Export</div>
+          <div>Use Cmd+Shift+P to export the active HTML page as PDF.</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-links">
+      <a href="../../README.md">Product README</a>
+      <a href="../../assets/app-icon.png">Local image asset</a>
+      <a href="#top">Back to top</a>
+    </footer>
+  </main>
+</body>
+</html>

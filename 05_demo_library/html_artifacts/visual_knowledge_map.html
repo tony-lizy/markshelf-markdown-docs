@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visual Knowledge Map</title>
+  <link rel="stylesheet" href="assets/html_examples.css">
+  <style>
+    .map-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr 1fr;
+      gap: 14px;
+      align-items: stretch;
+    }
+
+    .map-column {
+      display: grid;
+      gap: 14px;
+    }
+
+    .signal {
+      min-height: 116px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .signal strong {
+      font-size: 15px;
+    }
+
+    .centerpiece {
+      display: grid;
+      place-items: center;
+      min-height: 374px;
+      text-align: center;
+      background:
+        linear-gradient(135deg, rgba(49, 215, 255, 0.16), rgba(255, 92, 147, 0.11)),
+        rgba(255, 255, 255, 0.05);
+    }
+
+    .big-number {
+      font-size: clamp(72px, 13vw, 150px);
+      line-height: 0.86;
+      font-weight: 900;
+      background: linear-gradient(120deg, var(--cyan), var(--mint), var(--amber));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    @media (max-width: 900px) {
+      .map-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main id="top" class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark"></span>Knowledge Map</div>
+      <nav class="nav">
+        <a href="index.html">Gallery</a>
+        <a href="#map">Map</a>
+        <a href="#links">Links</a>
+        <a href="../../03_reading_experience/Theme and Focus Mode.md">Theme docs</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Dense visual artifact</span>
+        <h1>A map for testing local reader semantics.</h1>
+        <p class="lede">
+          This page stresses layout, scrolling, inline styles, local Markdown links,
+          local image links, same-page anchors, and cross-HTML navigation.
+        </p>
+      </div>
+      <div class="panel centerpiece">
+        <div>
+          <div class="big-number">HTML</div>
+          <p>Rendered locally through native WebKit</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="map" class="section panel">
+      <h2>Capability map</h2>
+      <div class="map-grid">
+        <div class="map-column">
+          <article class="card signal">
+            <strong>Discovery</strong>
+            <p>File tree, Quick Open, Finder open, and restored tabs share one readable-document model.</p>
+          </article>
+          <article class="card signal">
+            <strong>Persistence</strong>
+            <p>Scroll position and read state use the same path key as Markdown documents.</p>
+          </article>
+          <article class="card signal">
+            <strong>Recents</strong>
+            <p>HTML files behave like reading objects instead of anonymous previews.</p>
+          </article>
+        </div>
+        <div class="panel stage">
+          <div class="orbit"></div>
+          <div class="orbit"></div>
+          <div class="orbit"></div>
+          <div class="node core">MarkShelf</div>
+          <a class="node n1" href="ai_research_brief.html">Brief</a>
+          <a class="node n2" href="interactive_ops_dashboard.htm">Dashboard</a>
+          <a class="node n3" href="../../03_reading_experience/Reading Surface.md">Reader</a>
+          <a class="node n4" href="../../assets/app-icon.png">Image</a>
+        </div>
+        <div class="map-column">
+          <article class="card signal">
+            <strong>Find</strong>
+            <p>Injected DOM find highlights visible text and reports match counts to the shared FindBar.</p>
+          </article>
+          <article class="card signal">
+            <strong>Export</strong>
+            <p>The active HTML WebView owns PDF export, so it cannot accidentally export a stale Markdown tab.</p>
+          </article>
+          <article class="card signal">
+            <strong>Safety</strong>
+            <p>Remote subresources are blocked, while intentional top-level web links leave the app.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="links" class="section panel">
+      <h2>Local link checklist</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>HTML to HTML</h3>
+          <p>Open another local HTML document in MarkShelf.</p>
+          <a href="ai_research_brief.html">Open brief</a>
+        </article>
+        <article class="card">
+          <h3>HTML to Markdown</h3>
+          <p>Open a Markdown document through the same reader tab model.</p>
+          <a href="../../01_product_tour/Product Feature Matrix.md">Open feature matrix</a>
+        </article>
+        <article class="card">
+          <h3>HTML to image</h3>
+          <p>Open a workspace image through the system default app.</p>
+          <a href="../../assets/app-icon.png">Open local image</a>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer-links">
+      <a href="index.html">Gallery</a>
+      <a href="#top">Back to top</a>
+    </footer>
+  </main>
+</body>
+</html>
